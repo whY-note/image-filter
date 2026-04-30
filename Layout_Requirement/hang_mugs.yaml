@@ -1,5 +1,5 @@
-# Requirement of mug_hanging
-task_name: mug_hanging
+# Requirement of hang_mugs
+task_name: hang_mugs
 requirements:
   - 杯子之间要分散
   - 杯子不被机械臂或其他物品遮挡
@@ -7,4 +7,4 @@ requirements:
   - 杯架的杆子相对于下方水平线的角度是[-25度, +25度]
   - 杯架位置可以变，但变化范围不大
 
-target_count: 120
+target_count: 300
