@@ -9,6 +9,7 @@ pip install -r requirements.txt
 ```
 
 ## How to start?
+0. 将要筛选的图片放在`./images/`目录下
 
 1. 激活你的 conda 环境，然后运行程序：
 
